@@ -8,13 +8,18 @@ It is a Python command-line tool for League streamers. It reads your ranked data
 
 ## Quickstart
 
+From the repository root, create a Python environment and copy the settings template:
+
 ```bash
-pip install -r requirements.txt
-cp .env.example .env        # then set RIOT_API_KEY in .env
-python main.py monitor
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+cp .env.example .env
 ```
 
-Get a key from the [Riot Developer Portal](https://developer.riotgames.com/). Start a League game and the monitor detects the active account, writes the overlays to `obs_data/`, and refreshes them every 5 seconds by default.
+On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`. Get a key from the [Riot Developer Portal](https://developer.riotgames.com/) and set `RIOT_API_KEY` in your local `.env`.
+
+To preview an overlay before a stream, run `python main.py overlay <game_name> <tag_line> [region]`. When the League client is running, use `python main.py detect` to verify account detection and `python main.py monitor` to keep the HTML files in `obs_data/` up to date. Next, add the combined file in [OBS setup](#obs-setup).
 
 ## Commands
 
