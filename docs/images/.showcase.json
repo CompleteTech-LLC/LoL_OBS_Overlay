@@ -1,0 +1,71 @@
+{
+ "outputs": {
+  "README.md": {
+   "bytes": 6632,
+   "fingerprint": "1a208b047756185099ecb803dabb93d257baf75945bb6ec4cf98733c873db310",
+   "repository_id": 1026884337,
+   "sha256": "aaf1b5b3f889a44e16778f615fbe3fddffb328b94e6fdc3a9e16131cc8f8c734",
+   "staged_description": {
+    "live_description_sha256": "4ce3efd8cb195275e9edfbf2f6058fbfe404903a848ffc75db585f1ecf3f3d04",
+    "sha256": "0756d1c66eef3be9e65b698d695f55a7bab2149c3654bd0d89a94af89d0d2a5e",
+    "text": "Monitor League of Legends accounts and update stream overlays for OBS."
+   },
+   "tagline_sha256": "ab3f86ff6d4bc0984bd2f1c30e15aa4158159d9b0e97dae9dc92fe8dfeab8534"
+  },
+  "banner.png": {
+   "bytes": 61133,
+   "chips": [
+    {
+     "box": [
+      520,
+      257.9,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      628.1,
+      257.9,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "51bbf03b0332f20f78099e2eadc0d60546f5eea243fec2ea360b932cbeb6bc9b",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1026884337,
+   "scale": 1,
+   "sha256": "bf173dfe017258cfba25849894975e2e73331fbddbfed81a70c67d62f00e8f73",
+   "staged_description": {
+    "live_description_sha256": "4ce3efd8cb195275e9edfbf2f6058fbfe404903a848ffc75db585f1ecf3f3d04",
+    "sha256": "0756d1c66eef3be9e65b698d695f55a7bab2149c3654bd0d89a94af89d0d2a5e",
+    "text": "Monitor League of Legends accounts and update stream overlays for OBS."
+   }
+  },
+  "card.svg": {
+   "bytes": 16909,
+   "fingerprint": "51bbf03b0332f20f78099e2eadc0d60546f5eea243fec2ea360b932cbeb6bc9b",
+   "repository_id": 1026884337,
+   "sha256": "39fc80ac0a17537fb5f98f46a4f8831d1ac5f13d58482deac3651e2a923b5ff6",
+   "staged_description": {
+    "live_description_sha256": "4ce3efd8cb195275e9edfbf2f6058fbfe404903a848ffc75db585f1ecf3f3d04",
+    "sha256": "0756d1c66eef3be9e65b698d695f55a7bab2149c3654bd0d89a94af89d0d2a5e",
+    "text": "Monitor League of Legends accounts and update stream overlays for OBS."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
